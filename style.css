@@ -443,7 +443,6 @@
   
   .menu__list {
     display: flex;
-    flex-wrap: wrap;
     gap: var(--space-xs);
   }
 
@@ -537,7 +536,6 @@
       "main"
       "footer";
 
-    grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto 1fr auto;
     min-block-size: 100dvb;
   }
@@ -590,15 +588,6 @@
     color: var(--color-footer-text);
     background-color: color-mix(in oklab, var(--shadow-color) 72%, transparent);
   }
-
-  table {
-    inline-size: 100%;
-    border-collapse: collapse;
-  }
-
-  th, td {
-    overflow-wrap: anywhere;
-    min-inline-size: 0;
 }
 
   thead th {
@@ -718,10 +707,6 @@
       gap: var(--space-s);
     }
   }
-
-  .feedbackform fieldset {
-    min-inline-size: 0;
-  }
 }
 
 @layer base {
@@ -763,10 +748,6 @@
     picture img {
       aspect-ratio: 16 / 9;
     }
-  }
-
-  audio {
-    max-inline-size: 100%;
   }
 }
 
