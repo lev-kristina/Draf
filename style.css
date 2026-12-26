@@ -1188,7 +1188,7 @@
     margin: 0;
     padding-block: var(--space-2xs);
     padding-inline: var(--space-s);
-    color: var(--color-text);
+    color: var(--color-footer-text);
     background-color: color-mix(in oklab, var(--shadow-color) 72%, transparent);
     box-sizing: border-box;
   }
