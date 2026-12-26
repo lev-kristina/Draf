@@ -716,8 +716,8 @@
 }
 
 @layer components {
-  figure { inline-size: 100%; max-inline-size: 28rem; }
-  figure img { inline-size: 100%; max-inline-size: 28rem; }
+  figure { inline-size: 100%; max-inline-size: min(28rem, 100%); }
+  figure img { inline-size: 100%; max-inline-size: 100%; }
   
   iframe {
     inline-size: 100%;
