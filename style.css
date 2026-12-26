@@ -1161,3 +1161,24 @@
   }
 }
 
+@layer components {
+  .feedback figure {
+    inline-size: 100%;
+    max-inline-size: 100%;
+  }
+
+  .feedback figure img {
+    inline-size: 100%;
+    max-inline-size: 100%;
+    block-size: auto;
+  }
+
+  .feedback figcaption {
+    position: static;
+    inset-inline: auto;
+    inset-block-end: auto;
+    color: var(--color-text);
+    background-color: var(--color-surface);
+  }
+}
+
