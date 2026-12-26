@@ -404,7 +404,7 @@
     inline-size: fit-content;
     max-inline-size: 100%;
     overflow: clip;
-    background-color: var(--color-surface);
+    background-color: color-mix(in oklab, var(--shadow-color) 72%, transparent);
     box-shadow: var(--shadow-m);
   }
 
