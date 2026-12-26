@@ -1195,7 +1195,7 @@
 }
 
 @layer components {
-  #wardrobe > img {
+  .wardrobe > img {
     display: block;
     inline-size: 100%;
     max-inline-size: min(500px, 100%);
