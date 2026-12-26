@@ -1193,3 +1193,14 @@
     box-sizing: border-box;
   }
 }
+
+@layer components {
+  #wardrobe > img {
+    display: block;
+    inline-size: 100%;
+    max-inline-size: min(500px, 100%);
+    block-size: auto;
+    margin-block-start: var(--space-s);
+    object-fit: contain;
+  }
+}
