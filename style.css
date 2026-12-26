@@ -570,7 +570,7 @@
     grid-column: full;
     padding-block: var(--space-l);
     padding-inline: var(--page-gutter);
-    background-color: var(--color-surface);
+    background-color: var(--color-bg);
   }
 }
 
