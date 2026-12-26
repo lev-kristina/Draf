@@ -745,6 +745,12 @@
       aspect-ratio: 16 / 9;
     }
   }
+
+  @media (max-width: 39.999rem) {
+    picture img {
+      aspect-ratio: 1 / 1;
+    }
+  }
 }
 
 @layer base {
@@ -1120,5 +1126,17 @@
     
   :root {
     scroll-behavior: auto;
+  }
+}
+
+@layer components {
+  @media (max-width: 30rem) {
+    header {
+      gap: var(--space-xs);
+    }
+
+    .menu__list {
+      flex-wrap: wrap;
+    }
   }
 }
