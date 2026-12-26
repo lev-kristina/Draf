@@ -59,6 +59,85 @@
           <p>Нет, алмазы можно либо накопить, либо купить за внутреннюю валюту.</p>
         </details>
       </section>
+      <section class="feedback" id="feedback">
+        <h2>Форма обратной связи</h2>
+        <p>Новые разделы в путеводителе могут появиться благодаря Вашим рекомендациям и предложениям!</p> 
+        <p>Даже небольшие комментарии помогают нам становиться лучше!</p>
+        <form class="feedbackform" action="https://example.org/signup" method="post">
+          <p>
+            <label class="info" for="name">Имя (обязательное поле)</label>
+            <input type="text" autocomplete="name" id="name" name="name" required>
+          </p>
+          <p>
+            <label for="email">Электронная почта (обязательное поле)</label>
+            <input type="email" autocomplete="email" id="email" name="email" required>
+          </p>
+          <p>
+            <label for="tel">Номер телефона</label>
+            <input type="tel" autocomplete="tel" id="tel" name="tel"
+                   placeholder="+7800555555"
+                   pattern="\+7[0-9]{10}"
+                   title="Знак + и 11 цифр без пробелов">
+          </p>
+          <p>
+            <label for="comment">Комментарий (не более 200 слов)</label>
+            <textarea maxlength="200" id="comment" name="comment" rows="1">Введете текст...</textarea>
+          </p>
+          <p>
+            <label for="date">Дата обращения</label>
+            <input type="date" id="date" name="date" min="2026-01-01">
+          </p>
+          <p>  
+            <fieldset>
+              <legend>Как давно Вы являетесь пользователем игры?</legend> 
+              <label><input type="radio" name="time" value="severalmonths"> 1-12 месяцев</label>
+              <label><input type="radio" name="time" value="years"> 1-3 лет</label>
+              <label><input type="radio" name="time" value="multipleyears"> 5+ лет</label>
+            </fieldset>
+          </p>
+          <p>
+            <label for="specialevent">Выберите особенное специальное событие</label>
+            <input type="text" id="specialevent" name="specialevent" list="specialevents">
+            <datalist id="specialevents">
+              <option value="Сказания о весне"></option>
+              <option value="Поезд чудес"></option>
+              <option value="Подводное путешествие"></option>
+              <option value="Легенда ивы"></option>
+            </datalist>
+          </p>
+          <p>
+            <label for="effective">Была ли страница полезна для Вас?</label>
+            <select id="effective" name="effective">
+              <option value="yes">Да</option>
+              <option value="no">Нет</option>
+              <option value="partially">Частично</option>
+            </select>
+          </p>
+          <p>
+            <label>
+              <input type="checkbox" name="consent" required>
+              Согласие на обработку персональных данных
+            </label>
+          </p> 
+          <p>
+            <label>
+              <input type="checkbox" name="remind" role="switch" checked>   
+              Напомнить оценить игру!
+            </label>
+          </p>
+          <p>
+          <button type="submit" aria-label="Отправить заполненную форму">Отправить</button>
+          </p>
+          <p>
+          <button type="reset" aria-disabled="true">Очистить форму</button>
+          </p>
+        </form>
+        <figure>
+          <img src="https://i.ytimg.com/vi/f_g1VSSoXa8/maxresdefault.jpg" width="500" height="300"
+               alt="В игре можно подобрать разные стилизации одного наряда">
+          <figcaption>Огромный выбор нарядов и стилизаций на любой вкус!</figcaption>
+        </figure>
+      </section>
     </main>
     <footer>
       <p><strong>Разработчик и правообладатель игры</strong></p>
