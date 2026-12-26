@@ -443,6 +443,7 @@
   
   .menu__list {
     display: flex;
+    flex-wrap: wrap;
     gap: var(--space-xs);
   }
 
@@ -537,6 +538,7 @@
       "footer";
 
     grid-template-rows: auto 1fr auto;
+    grid-template-columns: minmax(0, 1fr);
     min-block-size: 100dvb;
   }
 
@@ -559,6 +561,7 @@
   
   main > * {
     grid-column: content;
+    min-inline-size: 0;
   }
 }
 
@@ -588,7 +591,6 @@
     color: var(--color-footer-text);
     background-color: color-mix(in oklab, var(--shadow-color) 72%, transparent);
   }
-}
 
   thead th {
     position: sticky;
@@ -674,7 +676,7 @@
   .questions {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(14rem, 100%), 1fr));
-    gap: var(--space-md) var(--space-s);
+    gap: var(--space-m) var(--space-s);
   }
 
   .questions details { container: questions / inline-size; }
@@ -715,7 +717,7 @@
   }
   
   main > section + section {
-    margin-block-start: clamp(var(--space-lg), 1rem + 3vi, var(--space-xl));
+    margin-block-start: clamp(var(--space-l), 1rem + 3vi, var(--space-xl));
   }
 }
 
@@ -827,7 +829,7 @@
   
   .feedbackform button {
     min-block-size: var(--field-size);
-    padding-inline: var(--space-md);
+    padding-inline: var(--space-m);
     border: 1px solid transparent;
     border-radius: var(--radius-s);
     color: var(--color-bg);
@@ -856,6 +858,7 @@
     padding-inline: var(--space-s);
     border: 1px solid var(--field-border);
     border-radius: var(--radius-s);
+    min-inline-size: 0;
   }
   
   .feedbackform legend {
