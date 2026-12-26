@@ -395,7 +395,7 @@
 
 @layer components {
   
-  :where(figure, video, iframe) {
+  :where(figure, img, iframe) {
     border-radius: var(--radius-m);
   }
 
@@ -1162,14 +1162,12 @@
 }
 
 @layer components {
-  /* Родитель формы, если figure лежит внутри секции #feedback после form */
   .feedback {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-s);
   }
 
-  /* Выравниваем figure по ширине формы */
   .feedback figure {
     inline-size: 100%;
     max-inline-size: min(28rem, 100%);
@@ -1183,7 +1181,6 @@
     block-size: auto;
   }
 
-  /* figcaption: обычный поток, прилегает к краям картинки/формы */
   .feedback figcaption {
     position: static;
     inset: auto;
