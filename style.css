@@ -972,7 +972,7 @@
     --accent-hover: color-mix(in oklab, var(--color-accent) 82%, var(--color-text));
     --accent-active: color-mix(in oklab, var(--color-accent) 64%, var(--color-text));
     --state-surface: color-mix(in oklab, var(--color-accent) 12%, transparent);
-    --state-off: color-mix(in oklab, var(--color-text) 45%, transparent);
+    --state-off: color-mix(in oklab, var(--color-text) 70%, transparent);
   }
 }
 
@@ -1202,5 +1202,11 @@
     block-size: auto;
     margin-block-start: var(--space-s);
     object-fit: contain;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  figcaption {
+    background-color: color-mix(in oklab, var(--shadow-color) 92%, transparent);
   }
 }
