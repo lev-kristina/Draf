@@ -443,6 +443,7 @@
   
   .menu__list {
     display: flex;
+    flex-wrap: wrap;
     gap: var(--space-xs);
   }
 
@@ -536,7 +537,7 @@
       "main"
       "footer";
 
-    
+    grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto 1fr auto;
     min-block-size: 100dvb;
   }
@@ -594,6 +595,11 @@
     inline-size: 100%;
     border-collapse: collapse;
   }
+
+  th, td {
+    overflow-wrap: anywhere;
+    min-inline-size: 0;
+}
 
   thead th {
     position: sticky;
@@ -712,6 +718,10 @@
       gap: var(--space-s);
     }
   }
+
+  .feedbackform fieldset {
+    min-inline-size: 0;
+  }
 }
 
 @layer base {
@@ -753,6 +763,10 @@
     picture img {
       aspect-ratio: 16 / 9;
     }
+  }
+
+  audio {
+    max-inline-size: 100%;
   }
 }
 
